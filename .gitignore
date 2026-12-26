@@ -1,0 +1,5 @@
+/Manifest.toml
+.vscode/
+datasets
+datasets/
+*.json
